@@ -1,0 +1,19 @@
+{
+  "users": {
+    "thereddevils": {
+      "id": "57673626-381a-4cc4-a21b-6a3bc2e4ef35",
+      "username": "thereddevils",
+      "passwordSalt": "6f49360c4e60e5497b2c6f09d5549582",
+      "passwordHash": "59aee0d4ad706cb9a785c5b8c551e9e018772fb251577c7ebd5c550760cc9d78eca682c6041b0ee008b983062d3818fdfd329fd996b7b10b5df3cc5683fa5a15",
+      "progress": {
+        "formation": "4-3-3",
+        "lineup": {},
+        "selectedManagerId": null,
+        "review": null,
+        "savedAt": "2026-05-05T16:43:47.798Z"
+      },
+      "createdAt": "2026-05-05T16:43:47.756Z",
+      "updatedAt": "2026-05-05T16:43:47.798Z"
+    }
+  }
+}
